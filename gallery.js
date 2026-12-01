@@ -42,30 +42,212 @@ const galleries = {
       ]
     ]
   },
-  "fernvale": {
-    "title": "Fernvale Leisure Club & Resort",
+  "expenses": {
+    "title": "Expenses System",
     "images": [
       [
-        "fernvale",
-        "Fernvale resort website with aerial pool photography"
+        "old-projects/expenses-01",
+        "Expenses System sign-in screen"
+      ],
+      [
+        "old-projects/expenses-02",
+        "Dashboard and expense workflow"
+      ],
+      [
+        "old-projects/expenses-03",
+        "Supplier sales invoices list"
+      ],
+      [
+        "old-projects/expenses-04",
+        "Invoice detail view"
+      ],
+      [
+        "old-projects/expenses-05",
+        "Invoice editing form"
+      ],
+      [
+        "old-projects/expenses-06",
+        "Purchased-item price list"
+      ],
+      [
+        "old-projects/expenses-07",
+        "Add item to the price list"
+      ],
+      [
+        "old-projects/expenses-08",
+        "Expense liquidation report"
+      ],
+      [
+        "old-projects/expenses-09",
+        "User management"
       ]
     ]
   },
-  "expenses": {
-    "title": "Expense tracking & liquidation",
+  "network": {
+    "title": "Multi-Site Network Architecture",
     "images": [
       [
-        "expenses",
-        "Sign-in screen for the expenses tracker"
+        "old-projects/network-01",
+        "Network monitoring interface"
+      ],
+      [
+        "old-projects/network-02",
+        "Router and network status display"
+      ],
+      [
+        "old-projects/network-03",
+        "Multi-site network monitoring console"
+      ],
+      [
+        "old-projects/network-04",
+        "Network device command-line configuration"
+      ]
+    ]
+  },
+  "cctv": {
+    "title": "Campus CCTV Surveillance Network",
+    "images": [
+      [
+        "old-projects/cctv-01",
+        "CCTV recorder and surveillance equipment"
+      ],
+      [
+        "old-projects/cctv-02",
+        "Installing an IP camera"
+      ],
+      [
+        "old-projects/cctv-03",
+        "Mounting a campus surveillance camera"
+      ],
+      [
+        "old-projects/cctv-04",
+        "Mobile view of camera feeds"
       ]
     ]
   },
   "tools": {
-    "title": "Tool tracking & attendance",
+    "title": "Tool Tracking & Employee Attendance System",
     "images": [
       [
-        "tools",
-        "Construction Tool Tracker sign-in portal"
+        "old-projects/tools-01",
+        "Construction tool tracker sign-in"
+      ],
+      [
+        "old-projects/tools-02",
+        "Tool tracking dashboard"
+      ],
+      [
+        "old-projects/tools-03",
+        "Tool inventory list"
+      ],
+      [
+        "old-projects/tools-04",
+        "Employee directory"
+      ],
+      [
+        "old-projects/tools-05",
+        "Tool borrowing and scan flow"
+      ],
+      [
+        "old-projects/tools-06",
+        "Employee details form"
+      ],
+      [
+        "old-projects/tools-07",
+        "Add employee form"
+      ],
+      [
+        "old-projects/tools-08",
+        "Attendance report"
+      ],
+      [
+        "old-projects/tools-09",
+        "Audit trail"
+      ]
+    ]
+  },
+  "fernvale": {
+    "title": "Fernvale Leisure Club & Resort Website",
+    "images": [
+      [
+        "old-projects/fernvale-01",
+        "Resort website homepage"
+      ],
+      [
+        "old-projects/fernvale-02",
+        "About Fernvale and property highlights"
+      ],
+      [
+        "old-projects/fernvale-03",
+        "Booking information for resort guests"
+      ],
+      [
+        "old-projects/fernvale-05",
+        "Direct booking page and guest information"
+      ],
+      [
+        "old-projects/fernvale-06",
+        "Accommodation introduction"
+      ],
+      [
+        "old-projects/fernvale-07",
+        "Room listings"
+      ],
+      [
+        "old-projects/fernvale-08",
+        "Activities and island adventures"
+      ],
+      [
+        "old-projects/fernvale-09",
+        "Resort gallery"
+      ],
+      [
+        "old-projects/fernvale-10",
+        "Dining information"
+      ],
+      [
+        "old-projects/fernvale-11",
+        "Guest amenities"
+      ],
+      [
+        "old-projects/fernvale-12",
+        "Guest testimonials"
+      ],
+      [
+        "old-projects/fernvale-13",
+        "Coron destination information"
+      ],
+      [
+        "old-projects/fernvale-14",
+        "Contact and booking section"
+      ],
+      [
+        "old-projects/fernvale-15",
+        "Mobile homepage"
+      ],
+      [
+        "old-projects/fernvale-16",
+        "Mobile resort navigation"
+      ],
+      [
+        "old-projects/fernvale-17",
+        "Mobile property introduction"
+      ],
+      [
+        "old-projects/fernvale-18",
+        "Mobile booking information"
+      ],
+      [
+        "old-projects/fernvale-19",
+        "Mobile booking flow"
+      ],
+      [
+        "old-projects/fernvale-20",
+        "Mobile accommodation listing"
+      ],
+      [
+        "old-projects/fernvale-21",
+        "Mobile resort footer"
       ]
     ]
   }
