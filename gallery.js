@@ -1,3 +1,36 @@
+// Respect a saved preference, then the operating-system setting.
+const root = document.documentElement;
+const themeToggle = document.querySelector('#theme-toggle');
+const themeLabel = document.querySelector('#theme-toggle-label');
+let activeTheme = 'light';
+try { activeTheme = localStorage.getItem('avn-portfolio-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); } catch {}
+function applyTheme(theme, save = false) {
+  activeTheme = theme;
+  root.dataset.theme = theme;
+  const dark = theme === 'dark';
+  themeToggle.setAttribute('aria-pressed', String(dark));
+  themeToggle.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
+  themeLabel.textContent = dark ? 'Light mode' : 'Dark mode';
+  if (save) { try { localStorage.setItem('avn-portfolio-theme', theme); } catch {} }
+}
+applyTheme(activeTheme);
+themeToggle.hidden = false;
+themeToggle.addEventListener('click', () => applyTheme(activeTheme === 'dark' ? 'light' : 'dark', true));
+
+// Reveal content once as it enters the viewport. Reduced-motion users skip these effects.
+if ('IntersectionObserver' in window && matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+  const revealItems = document.querySelectorAll('.section-heading, .projects article, .field-layout > *, .profile, .timeline li, .skills > div, .learning > div');
+  if (revealItems.length) {
+    root.classList.add('motion-ready');
+    const revealObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) { entry.target.classList.add('in-view'); revealObserver.unobserve(entry.target); }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -28px 0px' });
+    revealItems.forEach(item => { item.classList.add('reveal'); revealObserver.observe(item); });
+  }
+}
+
 const galleries = {
   "quad": {
     "title": "QUAD document tracker",
