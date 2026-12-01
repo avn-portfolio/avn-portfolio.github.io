@@ -1,7 +1,7 @@
 :root {
   color-scheme: light;
   --ink: #0a1220;
-  --night: #090f1a;
+  --night: #080e1e;
   --blue: #194ccf;
   --ice: #eef3fe;
   --orange: #ff994d;
@@ -114,4 +114,10 @@ dialog figcaption { margin-top: 10px; font-size: .86rem; text-align: center; }
   .projects { grid-template-columns: 1fr; gap: 28px; } .brand { font-size: .89rem; gap: 6px; } .brand img { width: 28px; height: 28px; } nav { gap: 10px; font-size: .78rem; } .nav-contact { padding: 6px 8px; } .nav-contact span { display: none; } footer .wrap { align-items: start; padding-block: 16px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .stage img { transition: none; } }
+
+.brand img { width: 112px; height: 76px; object-fit: contain; border-radius: 0; }
+.brand-name { max-width: 230px; line-height: 1.15; }
+h1 { font-size: clamp(2.7rem, 4.1vw, 3.7rem); line-height: 1.03; letter-spacing: -.065em; }
+@media (max-width: 700px) { .brand-name { display: none; } .brand img { width: 88px; height: 60px; } h1 { font-size: clamp(2.9rem, 9vw, 4.1rem); } }
+@media (max-width: 480px) { .brand img { width: 74px; height: 51px; } nav { gap: 8px; font-size: .72rem; } }
 
