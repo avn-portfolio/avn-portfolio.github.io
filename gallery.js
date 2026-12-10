@@ -2,7 +2,7 @@
 const root = document.documentElement;
 const themeToggle = document.querySelector('#theme-toggle');
 const themeLabel = document.querySelector('#theme-toggle-label');
-let activeTheme = 'light';
+let activeTheme = root.dataset.theme || 'light';
 try { activeTheme = localStorage.getItem('avn-portfolio-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); } catch {}
 function applyTheme(theme, save = false) {
   activeTheme = theme;
@@ -19,7 +19,7 @@ themeToggle.addEventListener('click', () => applyTheme(activeTheme === 'dark' ? 
 
 // Reveal content once as it enters the viewport. Reduced-motion users skip these effects.
 if ('IntersectionObserver' in window && matchMedia('(prefers-reduced-motion: no-preference)').matches) {
-  const revealItems = document.querySelectorAll('.section-heading, .projects article, .field-layout > *, .profile, .timeline li, .skills > div, .learning > div');
+  const revealItems = document.querySelectorAll('.section-heading, .projects article, .service, .process-grid li, .profile, .founder-card');
   if (revealItems.length) {
     root.classList.add('motion-ready');
     const revealObserver = new IntersectionObserver(entries => {
